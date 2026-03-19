@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda2</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Agenda2</h1>
+    </header>
+    <main>
+        <section class="agenda">
+            <h2>Eventos</h2>
+            <ul id="eventos"></ul>
+            <button id="nuevo-evento">Nuevo Evento</button>
+        </section>
+        <section class="formulario" id="formulario">
+            <h2>Nuevo Evento</h2>
+            <form id="form-evento">
+                <label for="titulo">Título:</label>
+                <input type="text" id="titulo" name="titulo">
+                <label for="fecha">Fecha:</label>
+                <input type="date" id="fecha" name="fecha">
+                <label for="hora">Hora:</label>
+                <input type="time" id="hora" name="hora">
+                <label for="descripcion">Descripción:</label>
+                <textarea id="descripcion" name="descripcion"></textarea>
+                <button id="guardar-evento">Guardar</button>
+            </form>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
